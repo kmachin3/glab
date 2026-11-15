@@ -25,6 +25,8 @@ Every entry belongs under one of these headings: **Added** (new features),
 
 ### Changed
 
+- README: screenshots of the settings window, the tray menu and the About window
+  (`docs/images/`).
 - README: build status and license badges, a security section, and the MSYS2
   toolchain listed as tested (it is what the CI uses).
 - README: new section on keyboards that might be compatible (other G-Lab

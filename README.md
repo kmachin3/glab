@@ -22,6 +22,22 @@ When you close the game it goes back to your everyday profile. It is a single
 > but the code has **not** had an independent code review or security audit. See
 > [How this was made](#how-this-was-made).
 
+## Screenshots
+
+The settings window: pick a profile, choose the games that activate it and paint
+its lighting on the keyboard drawing.
+
+<p align="center">
+  <img src="docs/images/settings.png" alt="glab settings window showing the LoL profile with its games and its per-key lighting" width="820">
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center"><img src="docs/images/tray-menu.png" alt="The tray icon's menu" width="260"><br><sub>The tray menu</sub></td>
+    <td align="center"><img src="docs/images/about.png" alt="The About window" width="400"><br><sub>The About window</sub></td>
+  </tr>
+</table>
+
 ## Why this exists
 
 The G-Lab Keyz Elite 400 HE is a Hall-effect (magnetic) gaming keyboard with four
