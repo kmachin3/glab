@@ -1,0 +1,65 @@
+name: Keyboard compatibility report
+description: Tell me how glab behaves with a keyboard other than the reference one
+title: "[Keyboard] "
+labels: ["compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        glab has only been tried with the **G-Lab Keyz Elite 400 HE BW**. Reports about other
+        keyboards are very welcome, and confirmed keyboards will be listed in the README.
+        Please read the warning in the README before trying a keyboard of another model.
+  - type: input
+    id: model
+    attributes:
+      label: Keyboard brand and model
+      placeholder: "G-Lab Keyz Elite 400 HE (white/black)"
+    validations:
+      required: true
+  - type: input
+    id: usb-id
+    attributes:
+      label: USB id and interface
+      description: Shown in the keyboard picker as [VID:PID, interface PAGE].
+      placeholder: "1CA6:3916, interface FFB0"
+    validations:
+      required: true
+  - type: dropdown
+    id: check
+    attributes:
+      label: Did it pass the compatibility check?
+      options:
+        - "Yes, the check passed"
+        - "No, the check failed"
+        - "I did not run the check (same USB id as the reference keyboard)"
+    validations:
+      required: true
+  - type: dropdown
+    id: layout
+    attributes:
+      label: Key layout
+      options:
+        - "US (ANSI)"
+        - "ISO (QWERTY)"
+        - "AZERTY"
+        - "Other"
+    validations:
+      required: true
+  - type: dropdown
+    id: colors
+    attributes:
+      label: Did the colors land on the right keys?
+      options:
+        - "Yes, all of them"
+        - "Some keys are wrong"
+        - "No, most keys are wrong"
+        - "I could not tell"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Which keys were wrong, whether profile switching worked, anything unusual.
+    validations:
+      required: false

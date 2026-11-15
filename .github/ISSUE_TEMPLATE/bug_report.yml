@@ -1,0 +1,55 @@
+name: Bug report
+description: Something does not work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. For a **security** problem, do not use this form:
+        see the [security policy](https://github.com/kmachin3/glab/security/policy).
+  - type: input
+    id: version
+    attributes:
+      label: glab version
+      description: Shown in the tray menu, About glab.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 23H2"
+    validations:
+      required: true
+  - type: input
+    id: keyboard
+    attributes:
+      label: Keyboard
+      description: Model, and the USB id shown in Settings -> Choose another keyboard.
+      placeholder: "G-Lab Keyz Elite 400 HE BW, 1CA6:3916"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots, the game involved, whether the manufacturer's web page was open at the time.
+    validations:
+      required: false

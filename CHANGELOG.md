@@ -10,6 +10,15 @@ Every entry belongs under one of these headings: **Added** (new features),
 
 ## [Unreleased]
 
+### Added
+
+- Security policy (`SECURITY.md`) with private vulnerability reporting.
+- Issue forms (bug report, keyboard compatibility report, feature request) and a
+  pull request template.
+- Continuous integration: GitHub Actions builds the program on every push and
+  pull request, with the actions pinned to commit SHAs and kept up to date by
+  Dependabot.
+
 ### Changed
 
 - README: new section on keyboards that might be compatible (other G-Lab
