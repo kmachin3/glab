@@ -187,6 +187,37 @@ requires the same kind of answer. Please read the warning the program shows:
 If you try it with another G-Lab variant (for example the other colors, or an
 AZERTY layout) please open an issue and say how it went.
 
+### Keyboards that might be compatible
+
+glab has only been tried with the **G-Lab Keyz Elite 400 HE BW**. That said, it
+may also work, fully or partly, with:
+
+- **Other G-Lab products** built on the same board, such as the other variants of
+  the Keyz Elite 400 HE.
+- **Keyboards from other brands that use the same board and firmware.** Many
+  Hall-effect keyboards are made by a few manufacturers and sold under different
+  names, and they share their configuration software. One such family is
+  **SparkLink** (also written "Sparklinkplayjoy", after the domain that hosts its
+  web configuration tools). A [third-party article](https://gadgetoid.com/2025/09/13/what-the-heck-is-sparklinkplayjoy/)
+  lists several brands whose keyboards use SparkLink's web tools and notes that
+  boards sharing the same firmware are largely cross-compatible.
+
+Please treat this as a possibility, **not a promise**:
+
+- **It is unverified.** I have no evidence that the G-Lab Keyz Elite 400 HE
+  belongs to the SparkLink family (its configuration page is hosted at a
+  different address, and the article does not mention G-Lab), nor that glab's
+  commands work on any other keyboard. Two keyboards that look alike can speak
+  different protocols.
+- **Being on a list is not enough.** Even boards that share software may differ
+  in firmware version, key matrix or layout.
+- **The only real test is the compatibility check** in *Choose another
+  keyboard…*, with the precautions described above.
+
+If you try one, an issue with the keyboard model, its USB id (shown in the
+keyboard picker) and the result would help a lot, and I will add it to a list of
+confirmed keyboards here.
+
 ## Safety and limitations
 
 - **Reverse-engineered protocol.** There is no manufacturer documentation. glab

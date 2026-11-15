@@ -10,6 +10,12 @@ Every entry belongs under one of these headings: **Added** (new features),
 
 ## [Unreleased]
 
+### Changed
+
+- README: new section on keyboards that might be compatible (other G-Lab
+  products and keyboards sharing the same board, such as the SparkLink family),
+  stressing that this is unverified.
+
 ## [0.1.0] - 2026-11-15
 
 First public release.
