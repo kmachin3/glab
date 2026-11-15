@@ -43,9 +43,25 @@ To make a release:
 3. In `CHANGELOG.md`, rename **Unreleased** to the new version with today's date,
    add an empty **Unreleased** section above it, and update the links at the
    bottom.
-4. Commit, then tag the commit: `git tag vX.Y.Z`, and push the tag.
-5. Build in Release mode (the default) and create a GitHub release for the tag,
-   attaching `glab.exe` and its SHA-256 in the release notes.
+4. Commit and push to `main`, wait for the **Build** workflow to pass, then tag
+   that commit and push the tag:
+
+   ```
+   git tag vX.Y.Z
+   git push origin vX.Y.Z
+   ```
+
+5. That is all: the **Release** workflow (`.github/workflows/release.yml`) does
+   the rest. It builds `glab.exe`, checks that the tag matches the version in
+   `CMakeLists.txt`, takes the release notes from the matching `CHANGELOG.md`
+   section, adds the SHA-256, signs a build provenance attestation and creates
+   the GitHub release. If it fails, nothing is published; fix the cause and push
+   a new commit and tag (release tags `v*` are protected: they cannot be moved
+   or deleted, so a bad tag is replaced by the next version).
+
+You can rehearse the pipeline without publishing anything: *Actions → Release →
+Run workflow* with **dry run** ticked creates a **draft** release for a
+throw-away `dryrun-vX.Y.Z` tag, which you can then delete.
 
 ## Code style
 

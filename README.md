@@ -90,6 +90,10 @@ glab only decides *when* each profile is active and adds *per-profile lighting*.
 > anyway** if you trust the file. Some antivirus programs may also flag unsigned
 > programs. To be sure you have the genuine file, compare its SHA-256 with the
 > one in the release notes, or [build it yourself](#building-from-source).
+> Releases after 0.1.0 are built by GitHub Actions and carry a signed *build
+> provenance attestation*: `gh attestation verify glab.exe --repo kmachin3/glab`
+> proves the file was built from this repository's source (0.1.0 was built by
+> hand and has none).
 
 To uninstall: choose **Exit** in the tray menu, untick **Start with Windows**,
 then delete `glab.exe` and the folder `%APPDATA%\glab`.

@@ -9,6 +9,7 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_call:  # also used by release.yml, so the release is built exactly like CI
 
 # The workflow only needs to read the repository.
 permissions:

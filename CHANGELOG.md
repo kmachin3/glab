@@ -12,6 +12,10 @@ Every entry belongs under one of these headings: **Added** (new features),
 
 ### Added
 
+- Automated releases: pushing a `vX.Y.Z` tag builds the executable, checks the
+  tag against the version in `CMakeLists.txt`, takes the notes from this
+  changelog, and publishes the release with the SHA-256 and a signed build
+  provenance attestation.
 - Security policy (`SECURITY.md`) with private vulnerability reporting.
 - Issue forms (bug report, keyboard compatibility report, feature request) and a
   pull request template.
