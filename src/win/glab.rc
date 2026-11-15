@@ -1,0 +1,36 @@
+// Windows resources: the application manifest (visual styles, DPI awareness)
+// and the version information shown in the file's Properties dialog.
+#include <winresrc.h>
+
+#include "version.h"
+
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "glab.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION GLAB_VERSION_MAJOR, GLAB_VERSION_MINOR, GLAB_VERSION_PATCH, 0
+PRODUCTVERSION GLAB_VERSION_MAJOR, GLAB_VERSION_MINOR, GLAB_VERSION_PATCH, 0
+FILEFLAGSMASK 0x3fL
+FILEFLAGS 0x0L
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "kmachin3"
+            VALUE "FileDescription", "glab - keyboard profile and lighting switcher"
+            VALUE "FileVersion", GLAB_VERSION_STRING
+            VALUE "InternalName", "glab"
+            VALUE "LegalCopyright", "Copyright (c) 2026 kmachin3. MIT License. Made with vibe coding (Claude Sonnet 5.5)."
+            VALUE "OriginalFilename", "glab.exe"
+            VALUE "ProductName", "glab"
+            VALUE "ProductVersion", GLAB_VERSION_STRING
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

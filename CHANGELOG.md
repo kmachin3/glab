@@ -1,0 +1,44 @@
+# Changelog
+
+All notable changes to glab are recorded here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
+[Semantic Versioning](https://semver.org/): while the major version is `0`, the
+program is in initial development and anything may change between minor versions.
+
+Every entry belongs under one of these headings: **Added** (new features),
+**Changed**, **Deprecated**, **Removed**, **Fixed**, **Security**.
+
+## [Unreleased]
+
+## [0.1.0] - 2026-11-15
+
+First public release.
+
+### Added
+
+- Windows tray application that switches the G-Lab Keyz Elite 400 HE to the
+  profile assigned to the game that is running, and back to the idle profile
+  when it closes.
+- Per-profile lighting: light mode, brightness, speed and per-key colors,
+  designed on a clickable drawing of the keyboard.
+- First-run import of the profile names and the lighting stored in the keyboard.
+- Renaming of profiles and a "Read names" button.
+- Program picker that lists the programs with an open window, plus a file
+  browser, to choose the games of each profile.
+- Settings window with the polling interval, the web configuration address and
+  the language.
+- Keyboard picker with a compatibility check, to try keyboards other than the
+  reference one.
+- Link to the manufacturer's web configuration page, with a warning that it
+  needs Chrome or Edge.
+- English and Spanish interface, chosen from the Windows language and
+  changeable in Settings.
+- "About" window with the version, build date and credits.
+- `glab.exe --settings` command-line option.
+- "Start with Windows" option that only counts as enabled for the executable's
+  current location.
+- `tools/glab.py`, a small Python command-line tool for the protocol.
+- Documentation: README, protocol notes (`PROTOCOL.md`) and contributing guide.
+
+[Unreleased]: https://github.com/kmachin3/glab/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/kmachin3/glab/releases/tag/v0.1.0

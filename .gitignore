@@ -1,0 +1,14 @@
+# Build output
+build/
+cmake-build-*/
+out/
+
+# Editors and IDEs
+.vs/
+.vscode/
+.idea/
+*.user
+
+# Python
+__pycache__/
+*.pyc

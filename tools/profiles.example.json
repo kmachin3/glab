@@ -1,0 +1,25 @@
+{
+  "_comment": "Example configuration for tools/glab.py. Colors are #rrggbb. 'default' is the color of every key; 'keys' maps a color to the keys that use it instead.",
+
+  "idle": {
+    "profile": 0,
+    "mode": 21,
+    "brightness": 100,
+    "speed": 0,
+    "swatch": 6,
+    "default": "#ffffff",
+    "keys": {}
+  },
+  "gaming": {
+    "profile": 1,
+    "mode": 21,
+    "brightness": 100,
+    "speed": 0,
+    "swatch": 6,
+    "default": "#808080",
+    "keys": {
+      "#ff0000": ["W", "A", "S", "D"],
+      "#00ff00": ["Space"]
+    }
+  }
+}
