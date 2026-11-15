@@ -1,5 +1,8 @@
 # glab
 
+[![Build](https://github.com/kmachin3/glab/actions/workflows/build.yml/badge.svg)](https://github.com/kmachin3/glab/actions/workflows/build.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Automatic keyboard profile and lighting switching for the G-Lab Keyz Elite 400 HE.**
 
 glab is a small Windows tray application. It watches which programs are running
@@ -260,7 +263,7 @@ no `./configure` and no `make install`:
 
 | Tool | Why | How to get it on Windows |
 |---|---|---|
-| A C++17 compiler for Windows (MinGW-w64 GCC) | compiles the program | Tested with GCC 15.1 (the one that comes with the Qt installer). Other MinGW-w64 toolchains, such as WinLibs (`winget install BrechtSanders.WinLibs.POSIX.UCRT`) or [MSYS2](https://www.msys2.org), should work but have not been tried. Visual Studio's MSVC has not been tried either. |
+| A C++17 compiler for Windows (MinGW-w64 GCC) | compiles the program | Tested with GCC 15.1 (the one that comes with the Qt installer) and with [MSYS2](https://www.msys2.org)'s UCRT64 toolchain, which GitHub Actions uses to build every change. Other MinGW-w64 toolchains, such as WinLibs (`winget install BrechtSanders.WinLibs.POSIX.UCRT`), should work but have not been tried. Visual Studio's MSVC has not been tried either. |
 | [CMake](https://cmake.org) 3.21 or newer | generates the build | `winget install Kitware.CMake` |
 | [Ninja](https://ninja-build.org) | runs the build | `winget install Ninja-build.Ninja` |
 | An internet connection (first build only) | CMake downloads [hidapi](https://github.com/libusb/hidapi) 0.15.0 from GitHub and builds it as a static library | nothing to install |
@@ -314,6 +317,15 @@ What that means in practice:
   [Safety and limitations](#safety-and-limitations)).
 - There is **no automated test suite and no independent review**. Bugs are
   likely; please report them.
+
+## Security
+
+glab runs locally with your normal user rights and does not use the network. If
+you find a security problem, please **do not open a public issue**: report it
+privately through the repository's *Security* tab, as explained in
+[SECURITY.md](SECURITY.md). Every release lists the SHA-256 of `glab.exe`, and
+the repository's `main` branch and release tags are protected against deletion
+and history rewriting.
 
 ## Versioning
 

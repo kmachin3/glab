@@ -21,6 +21,8 @@ Every entry belongs under one of these headings: **Added** (new features),
 
 ### Changed
 
+- README: build status and license badges, a security section, and the MSYS2
+  toolchain listed as tested (it is what the CI uses).
 - README: new section on keyboards that might be compatible (other G-Lab
   products and keyboards sharing the same board, such as the SparkLink family),
   stressing that this is unverified.
