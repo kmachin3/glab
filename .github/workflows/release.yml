@@ -95,7 +95,7 @@ jobs:
               '**Check where it came from.** This file was built by this repository''s GitHub Actions workflow from the tagged commit. You can verify that with the GitHub CLI:',
               '',
               '```',
-              'gh attestation verify glab.exe --repo ' + $env:GITHUB_REPOSITORY,
+              ('gh attestation verify glab.exe --repo ' + $env:GITHUB_REPOSITORY),
               '```',
               '',
               '**Windows SmartScreen / antivirus:** `glab.exe` is not code-signed, so Windows SmartScreen may say "Windows protected your PC". Choose *More info -> Run anyway* if you trust the file, and compare the SHA-256 above (`Get-FileHash glab.exe` in PowerShell).',
